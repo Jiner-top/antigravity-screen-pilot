@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "antigravity-screen-pilot": {
+      "command": "<PATH_TO_REPO>\\.venv\\Scripts\\python.exe",
+      "args": [
+        "<PATH_TO_REPO>\\screen_pilot.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

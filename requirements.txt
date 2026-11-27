@@ -1,0 +1,7 @@
+mcp>=1.10.0
+PyQt6>=6.6.0
+pyautogui>=0.9.54
+mss>=9.0.0
+Pillow>=10.0.0
+pyperclip>=1.8.2
+pynput>=1.7.7
